@@ -26,7 +26,7 @@
     "@aws-cdk/aws-s3:createDefaultLoggingPolicy": true,
     "environments": {
       "dev": {
-        "account": "038462775617",
+        "account": "YOUR_DEV_ACCOUNT_ID",
         "region": "ap-southeast-1",
         "stage": "dev",
         "logRetentionDays": 7
