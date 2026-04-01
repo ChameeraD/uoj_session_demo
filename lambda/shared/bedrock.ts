@@ -58,7 +58,7 @@ export async function analyzeFeedback(
   const resolvedModelId =
     modelId ??
     process.env.BEDROCK_MODEL_ID ??
-    'anthropic.claude-3-sonnet-20240229-v1:0';
+    'apac.anthropic.claude-3-haiku-20240307-v1:0';
 
   const prompt = FEEDBACK_ANALYSIS_PROMPT
     .replace('{eventId}', eventId)

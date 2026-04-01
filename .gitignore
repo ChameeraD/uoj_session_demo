@@ -4,6 +4,7 @@
 node_modules
 dist
 cdk.out
+cdk.out.tmp
 .cdk.staging
 
 # CDK context (may contain account-specific values)

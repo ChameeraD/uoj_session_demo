@@ -35,7 +35,7 @@ export class ComputeStack extends cdk.Stack {
 
     const lambdaDir = path.join(__dirname, '../../lambda');
     const bedrockModelId =
-      props.bedrockModelId ?? 'anthropic.claude-3-sonnet-20240229-v1:0';
+      props.bedrockModelId ?? 'apac.anthropic.claude-3-haiku-20240307-v1:0';
 
     // --- Processing Lambda ---
     this.processorFunction = new NodejsFunction(this, 'ProcessorFunction', {
@@ -107,7 +107,8 @@ export class ComputeStack extends cdk.Stack {
         effect: iam.Effect.ALLOW,
         actions: ['bedrock:InvokeModel'],
         resources: [
-          `arn:aws:bedrock:${this.region}::foundation-model/${bedrockModelId}`,
+          `arn:aws:bedrock:${this.region}:${this.account}:inference-profile/${bedrockModelId}`,
+          `arn:aws:bedrock:*::foundation-model/*`,
         ],
       })
     );
