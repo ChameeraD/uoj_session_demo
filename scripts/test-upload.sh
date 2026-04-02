@@ -2,12 +2,12 @@
 set -e
 
 # Configuration
-API_URL="https://z09d2cqiea.execute-api.ap-southeast-1.amazonaws.com/dev"
-CLIENT_ID="47epbd6jm9aktfblhmuhqg7iej"
-USER_POOL_ID="ap-southeast-1_VJg4JLFe2"
-REGION="ap-southeast-1"
+API_URL="YOUR_API_URL_HERE"
+CLIENT_ID="YOUR_CLIENT_ID_HERE"
+USER_POOL_ID="YOUR_USER_POOL_ID_HERE"
+REGION="YOUR_REGION_HERE"
 EMAIL="YOUR_EMAIL_HERE"
-PASSWORD="Abcd1234"
+PASSWORD="YOUR_PASSWORD_HERE"
 
 # File to upload (pass as argument or default to sample)
 FILE_PATH="${1:-}"
